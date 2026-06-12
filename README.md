@@ -44,15 +44,10 @@ Trading foreign exchange and leveraged instruments carries a **substantial risk 
 
 Buy The Confluence Entry Protocol Now 
 
--
-
 ## Repository Contents (Preview)
-
+-Full strategy available only after purchase
 - `Equity-Curve.
 - `Profit-Results. Backtest performance highlights
-- Full strategy available only after purchase
-
----
 
 **Star this repository** if you're serious about improving your trading discipline.
 
